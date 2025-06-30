@@ -22,6 +22,10 @@ impl SoundTouch {
         }
     }
 
+    pub fn get_sample_rate(&self) -> u32 {
+        self.1
+    }
+
     pub fn put_samples(&mut self, samples: &[f32]) {
         unsafe {
             soundtouch::SoundTouch_putSamples(

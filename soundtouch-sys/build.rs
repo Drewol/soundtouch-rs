@@ -44,6 +44,7 @@ fn main() {
 
     let bindings = bindgen::builder()
         .header("wrapper.hpp")
+        .parse_callbacks(Box::new(bindgen::CargoCallbacks::new()))
         .enable_cxx_namespaces()
         .respect_cxx_access_specs(true)
         .allowlist_type("soundtouch::SoundTouch")
