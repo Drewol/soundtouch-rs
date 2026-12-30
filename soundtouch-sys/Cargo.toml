@@ -10,3 +10,7 @@ edition = "2021"
 [build-dependencies]
 cmake = "^0.1"
 bindgen = "0.72.0"
+flate2 = "1"
+sha2 = "0.10"
+tar = "0.4"
+ureq = "3"
